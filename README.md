@@ -21,6 +21,10 @@ Active development. Non-profit, free reports.
 
 Missing fact = not in public sources.
 
+## Weekly Public Freshness Note – 9 November 2026
+
+In the past seven days CISA added three actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. One affects WordPress websites and can let attackers run code during updates if the site is not current. Another involves Apple devices and software, while a third affects SonicWall VPN systems used by many small businesses. No new high-profile FBI cyber alerts appeared in the same window, though a joint CISA-FBI notice on protecting industrial refrigeration systems was issued. Small teams and individuals should check their websites, Apple products, and any VPN gear for available free vendor updates listed in public CISA alerts. All information is drawn from public sources only; missing fact = not in public sources.
+
 ## Weekly Public Freshness Note – 2 November 2026
 
 In the past seven days CISA added several actively exploited vulnerabilities to its public catalog, including critical remote-code-execution flaws in PHP that power many websites and an unrestricted file-upload issue in Adobe Magento and Commerce used by online stores. GitLab servers and certain Cisco firewalls also received new known-exploited listings, while Ivanti remote-access appliances saw additional chained flaws that attackers have already used. CISA and the FBI continue to urge immediate patching of the PHP issues and highlight ongoing ransomware activity such as SafePay that targets internet-facing systems. For small teams and individuals the practical step is to inventory any websites, media servers, or remote-access tools you run and apply the free vendor updates listed in the public CISA and FBI alerts. All information is drawn from public sources only; missing fact = not in public sources.
