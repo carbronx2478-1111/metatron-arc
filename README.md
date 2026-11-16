@@ -21,6 +21,10 @@ Active development. Non-profit, free reports.
 
 Missing fact = not in public sources.
 
+## Weekly Public Freshness Note – 16 November 2026
+
+In the past seven days CISA added more than ten actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. Several affect tools used by small teams and individuals, including a Google Chrome browser flaw that can allow attackers to run code from a malicious webpage and a Microsoft Outlook issue that can lead users into unsafe actions without extra clicks. Barracuda email security gateways used by some businesses also received new listings for authentication bypass and command injection. The FBI issued fresh public alerts on Gootloader malware that spreads through search-engine-poisoned websites and an AI-powered tool called ARTEX that automates attacks. Small teams should ensure their browsers, email software, and any email gateways receive free vendor updates listed in public CISA alerts; all information is drawn from public sources only; missing fact = not in public sources.
+
 ## Weekly Public Freshness Note – 9 November 2026
 
 In the past seven days CISA added three actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. One affects WordPress websites and can let attackers run code during updates if the site is not current. Another involves Apple devices and software, while a third affects SonicWall VPN systems used by many small businesses. No new high-profile FBI cyber alerts appeared in the same window, though a joint CISA-FBI notice on protecting industrial refrigeration systems was issued. Small teams and individuals should check their websites, Apple products, and any VPN gear for available free vendor updates listed in public CISA alerts. All information is drawn from public sources only; missing fact = not in public sources.
