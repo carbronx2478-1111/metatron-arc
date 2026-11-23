@@ -21,6 +21,10 @@ Active development. Non-profit, free reports.
 
 Missing fact = not in public sources.
 
+## Weekly Public Freshness Note – 23 November 2026
+
+In the past seven days CISA added nine actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. Several are critical and affect systems used by organizations of all sizes, including a Synology DiskStation Manager flaw already linked to ransomware campaigns, a LiteLLM issue that can allow remote code execution, and critical authentication bypasses in VMware vCenter and Cisco Expressway. CISA also issued an alert urging immediate patching of a critical Java runtime vulnerability known as Java4Shell that can allow unauthenticated remote code execution on certain processors. Small teams and individuals should prioritize free vendor updates for any network-attached storage devices, Java-based applications, and common enterprise tools listed in public CISA alerts. All information is drawn from public sources only; missing fact = not in public sources.
+
 ## Weekly Public Freshness Note – 16 November 2026
 
 In the past seven days CISA added more than ten actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. Several affect tools used by small teams and individuals, including a Google Chrome browser flaw that can allow attackers to run code from a malicious webpage and a Microsoft Outlook issue that can lead users into unsafe actions without extra clicks. Barracuda email security gateways used by some businesses also received new listings for authentication bypass and command injection. The FBI issued fresh public alerts on Gootloader malware that spreads through search-engine-poisoned websites and an AI-powered tool called ARTEX that automates attacks. Small teams should ensure their browsers, email software, and any email gateways receive free vendor updates listed in public CISA alerts; all information is drawn from public sources only; missing fact = not in public sources.
