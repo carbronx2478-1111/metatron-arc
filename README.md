@@ -21,6 +21,10 @@ Active development. Non-profit, free reports.
 
 Missing fact = not in public sources.
 
+## Weekly Public Freshness Note – 7 December 2026
+
+In the past seven days CISA added several actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. These include critical permission and authorization flaws in Ping Identity PingIDM identity software and Microsoft Azure API Management, plus an Acronis Backup issue and a high-probability Rejetto HTTP File Server vulnerability that individuals and small teams sometimes use for simple file sharing. The FBI also issued a public service announcement warning that cyber actors are using AI tools such as ARTEX to automate attacks from initial scanning through data theft against government, law enforcement, and critical infrastructure organizations. Small teams and individuals should check for free vendor updates on any file-sharing tools, backup software, or identity systems they run and stay alert for unusually fast or automated activity. All information is drawn from public sources only; missing fact = not in public sources.
+
 ## Weekly Public Freshness Note – 23 November 2026
 
 In the past seven days CISA added nine actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. Several are critical and affect systems used by organizations of all sizes, including a Synology DiskStation Manager flaw already linked to ransomware campaigns, a LiteLLM issue that can allow remote code execution, and critical authentication bypasses in VMware vCenter and Cisco Expressway. CISA also issued an alert urging immediate patching of a critical Java runtime vulnerability known as Java4Shell that can allow unauthenticated remote code execution on certain processors. Small teams and individuals should prioritize free vendor updates for any network-attached storage devices, Java-based applications, and common enterprise tools listed in public CISA alerts. All information is drawn from public sources only; missing fact = not in public sources.
