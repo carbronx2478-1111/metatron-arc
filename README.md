@@ -21,6 +21,10 @@ Active development. Non-profit, free reports.
 
 Missing fact = not in public sources.
 
+## Weekly Public Freshness Note – 14 December 2026
+
+In the past seven days CISA added roughly a dozen actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. High-priority ones for small teams and individuals include a critical code-injection flaw in Microsoft .NET Framework on Windows web servers that attackers are already exploiting for remote access, a related Windows IIS issue, a WhatsApp flaw that can leak a device’s location information, and a Microsoft Exchange problem. CISA published an alert calling for immediate free patching of the Microsoft web-server issues. Small teams and individuals should apply available free vendor updates for Windows, websites, email, and messaging apps and review public CISA alerts. All information is drawn from public sources only; missing fact = not in public sources.
+
 ## Weekly Public Freshness Note – 7 December 2026
 
 In the past seven days CISA added several actively exploited vulnerabilities to its public Known Exploited Vulnerabilities catalog. These include critical permission and authorization flaws in Ping Identity PingIDM identity software and Microsoft Azure API Management, plus an Acronis Backup issue and a high-probability Rejetto HTTP File Server vulnerability that individuals and small teams sometimes use for simple file sharing. The FBI also issued a public service announcement warning that cyber actors are using AI tools such as ARTEX to automate attacks from initial scanning through data theft against government, law enforcement, and critical infrastructure organizations. Small teams and individuals should check for free vendor updates on any file-sharing tools, backup software, or identity systems they run and stay alert for unusually fast or automated activity. All information is drawn from public sources only; missing fact = not in public sources.
